@@ -1,9 +1,0 @@
-pull_request_rules:
-  - name: keep up to date
-    conditions:
-      - base = main
-      - "#commits-behind > 0"
-      - number = 3
-    actions:
-      update:
-        bot_account: "{{ author }}"
