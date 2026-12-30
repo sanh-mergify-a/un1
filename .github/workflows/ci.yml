@@ -1,0 +1,11 @@
+name: ci
+on: [pull_request]
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        version: ["1", "2"]
+    steps:
+      - name: unit
+        run: echo "unit"
