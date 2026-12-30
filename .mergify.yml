@@ -1,5 +1,4 @@
-conflict_resolvers:
-  - auto: true
-  - paths:
-      - .github/workflows/*.yml
-    strategy: union
+defaults:
+  actions:
+    update:
+      bot_account: sanhacks3
