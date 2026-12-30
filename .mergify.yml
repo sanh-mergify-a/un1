@@ -6,4 +6,4 @@ pull_request_rules:
       - number = 3
     actions:
       update:
-        bot_account: "sanhacks3"
+        bot_account: "{{ author }}"
